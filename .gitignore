@@ -1,0 +1,25 @@
+# Local records and credentials
+AGENTS.md
+MEMORY.md
+CLAUDE.md
+.github-upload/
+douyin-data/
+output/
+cookies/
+*cookie*.json
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.log
+position.txt
+# Environments and generated files
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+desktop.ini
